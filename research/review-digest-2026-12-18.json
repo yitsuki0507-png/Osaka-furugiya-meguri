@@ -1,0 +1,83 @@
+{
+  "checkedAt": "2026-12-18",
+  "notice": "閲覧できた公開口コミ・抜粋の定性的な整理。全件集計ではない。顧客レビューの代表性は保証できない。サイト上に断定的な多数派率や星評価を掲載しない。",
+  "shops": {
+    "shop-1": {
+      "theme": "品ぞろえ・掘り出し物",
+      "summary": "洋服やスニーカーの種類が多く、掘り出し物探しを楽しめるという声が複数ある。一方、価格や接客への受け止め方には個人差も見られる。",
+      "source": "https://map.yahoo.co.jp/v3/place/JIWnmlwDiu-/review",
+      "label": "Yahoo!マップの口コミ",
+      "confidence": "複数の投稿で言及"
+    },
+    "shop-2": {
+      "theme": "ジャンルの幅・接客",
+      "summary": "ストリートからモードまでフロアごとに見比べられ、接客が丁寧という声が繰り返し見られる。価格はお得な品もある一方、希少品は高めとの意見も。",
+      "source": "https://ja.worldorgs.com/%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0/%E5%A4%A7%E9%98%AA%E5%B8%82/%E3%83%95%E3%82%A1%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B5%E3%83%AA%E3%83%BC%E5%BA%97/kindal-%E3%82%AB%E3%82%A4%E3%83%B3%E3%83%89%E3%82%AA%E3%83%AB-%E5%BF%83%E6%96%8E%E6%A9%8B%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E6%9D%91%E5%BA%97",
+      "label": "公開口コミの掲載ページ",
+      "confidence": "複数の投稿で言及"
+    },
+    "shop-3": {
+      "theme": "口コミは調査継続中",
+      "summary": "公開口コミが十分には確認できず、接客や価格について傾向を判断できない。公式案内ではブランド古着を中心に扱う店舗とされている。",
+      "source": "https://www.2ndstreet.jp/shop/details?shopsId=31976",
+      "label": "公式店舗情報",
+      "confidence": "口コミの傾向は未判定"
+    },
+    "shop-4": {
+      "theme": "ジャンルの広さ・価格",
+      "summary": "ストリートからハイブランド、ヴィンテージまで見られる点が評価されている。手頃な価格で見つかったという投稿もあるが、商品ごとに価格を確認したい。",
+      "source": "https://map.yahoo.co.jp/v3/place/FGzXTXr6KIk",
+      "label": "Yahoo!マップの口コミ",
+      "confidence": "少数の公開口コミを参照"
+    },
+    "shop-5": {
+      "theme": "デザイナーズ・価格",
+      "summary": "幅広いブランド品を見られるという声があり、タイミング次第で価格に納得できる品に出会ったという感想も。値段の印象は品物によって異なる。",
+      "source": "https://map.yahoo.co.jp/v3/place/rWPomJiKez-",
+      "label": "Yahoo!マップの口コミ",
+      "confidence": "少数の公開口コミを参照"
+    },
+    "shop-10": {
+      "theme": "ブランド品・店内の広さ",
+      "summary": "ブランド古着や掘り出し物を楽しむ声が見られる。一方、店内を比較的狭く感じたという投稿もあるため、ゆっくり見るなら混雑に注意したい。",
+      "source": "https://map.yahoo.co.jp/v3/place/H7V0OETgnx-/review",
+      "label": "Yahoo!マップの口コミ",
+      "confidence": "少数の公開口コミを参照"
+    },
+    "shop-11": {
+      "theme": "ブランド品・入りやすさ",
+      "summary": "ブランド品や珍しいアイテムが見られるという声がある。商店街の２階にあり、店内がコンパクトという感想と、入りやすいという感想がある。",
+      "source": "https://map.yahoo.co.jp/v3/place/PY-h0VoGUxE/review",
+      "label": "Yahoo!マップの口コミ",
+      "confidence": "少数の公開口コミを参照"
+    },
+    "shop-8": {
+      "theme": "スタッフの対応",
+      "summary": "確認できたGoogleマップの口コミ抜粋では、スタッフが親切で相談しやすいという声が複数見られる。品ぞろえや価格の傾向は追加確認が必要。",
+      "source": "https://www.google.com/maps/search/?api=1&query=UNION3%20%E5%BF%83%E6%96%8E%E6%A9%8B%E5%BA%97%20%E8%A5%BF%E5%BF%83%E6%96%8E%E6%A9%8B",
+      "label": "Googleマップの口コミ",
+      "confidence": "公開された口コミ抜粋を参照"
+    },
+    "shop-6": {
+      "theme": "品ぞろえ・価格",
+      "summary": "洋服やスニーカーなどの種類が多く、価格に納得して買い物できたという感想が複数見られる。商品状態と中古相場は一着ずつ比較したい。",
+      "source": "https://uridoki.net/furugi/kiji_30480/",
+      "label": "Google口コミを紹介した記事",
+      "confidence": "公開された口コミ抜粋を参照"
+    },
+    "shop-7": {
+      "theme": "接客・品ぞろえ・価格",
+      "summary": "ブランド服の品ぞろえやスタッフの親切な対応を評価する声が見られる。価格はやや高めという感想もあり、予算と照らして比較するのがよさそう。",
+      "source": "https://www.google.com/maps/search/?api=1&query=RINKAN%20%E5%8D%97%E5%A0%80%E6%B1%9F%E5%BA%97",
+      "label": "Googleマップの口コミ",
+      "confidence": "公開された口コミ抜粋を参照"
+    },
+    "shop-9": {
+      "theme": "ブランド古着・陳列",
+      "summary": "ヴィンテージ系の品ぞろえや見やすい陳列を評価する声がある。一方、買取査定や接客には異なる意見もあるため、購入と買取の評価は分けて考えたい。",
+      "source": "https://map.yahoo.co.jp/v3/place/j4_brL_vfqg/review",
+      "label": "Yahoo!マップの口コミ",
+      "confidence": "少数の公開口コミを参照"
+    }
+  }
+}
