@@ -13,7 +13,7 @@
 
 2026年12月18日、ユーザーの指定に基づき、掲載していた「UNION3 南堀江店」を**「UNION3 心斎橋店」**に修正しました。所在地は大阪府大阪市中央区西心斎橋1-4-17 シゲタニビル（[UNION3公式サイト](https://union3.co.jp/)で確認）。エリア絞り込みとGoogleマップも更新済みです。
 
-従来の `images/union3-minamihorie.webp` は南堀江店を参考にしたAI生成イメージで、心斎橋店には使っていません。心斎橋店の画像は `images/union3-shinsaibashi.svg` （写真準備中）です。
+従来の `images/union3-minamihorie.webp` は南堀江店を参考にしたAI生成イメージで、心斎橋店には使っていません。心斎橋店の画像は、ユーザー提供の参考画像をWebP化した `images/union3-shinsaibashi.webp` です（AI生成イメージであり、実店舗の写真ではありません）。
 
 ## 画像の差し替え
 
