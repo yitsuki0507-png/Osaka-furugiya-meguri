@@ -100,6 +100,15 @@
 }
 </script>
 <link rel="stylesheet" href="style.css">
+<style>
+#analytics-notice{position:fixed;bottom:12px;right:12px;z-index:20;width:min(420px,100% - 24px);max-height:80vh;overflow:auto;background:white;color:#152342;padding:16px;border:1px solid #cfd8ec;border-radius:10px;box-shadow:0 4px 24px #15234226;font-size:14px}
+#analytics-notice p{margin:0 0 12px}
+#analytics-notice a,#analytics-settings{text-decoration:underline;text-underline-offset:3px}
+#analytics-notice div{display:flex;gap:10px}
+#analytics-notice button{flex:1;cursor:pointer;border-radius:5px;border:1px solid #214ecc;color:#1644b6;background:white;padding:9px 3px;font-weight:bold}
+#analytics-notice #analytics-yes{background:#214ecc;color:white}
+#analytics-settings{background:none;cursor:pointer;border:none;color:inherit;font-size:13px;padding:6px}
+</style>
 </head>
 <body>
 
@@ -479,7 +488,89 @@
 </section>
 </main>
 <footer class="footer">
-<div class="wrap footer-inner"><span>古着屋めぐり。OSAKA</span><span>掲載画像はAI生成イメージです</span></div></footer>
+<div class="wrap footer-inner"><span>古着屋めぐり。OSAKA</span><button type="button" id="analytics-settings" hidden>アクセス解析の設定</button><span>掲載画像はAI生成イメージです</span></div></footer>
 <script src="filter.js" defer></script>
+<aside id="analytics-notice" aria-label="アクセス解析の設定" hidden>
+<p>ガイドの改善のため、Google アナリティクスのCookieを使い、閲覧状況や地図のクリックなどをGoogleに送信してもよいですか？ 選択はページ下部で変更できます。<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener noreferrer">Googleによるデータの利用</a></p>
+<div><button id="analytics-no" type="button">許可しない</button><button id="analytics-yes" type="button">許可する</button></div>
+</aside>
+<script>
+(() => {
+  const id = 'G-C9YMZQVMN8';
+  const key = 'osaka-furugiya:analytics';
+  const notice = document.querySelector('#analytics-notice');
+  const settings = document.querySelector('#analytics-settings');
+  const allowed = document.querySelector('#analytics-yes');
+  const denied = document.querySelector('#analytics-no');
+  let active = false;
+  let started = false;
+  function track(name, params = {}) {
+    if (active) window.gtag('event', name, params);
+  }
+  function start() {
+    active = true;
+    window['ga-disable-' + id] = false;
+    if (started) return;
+    started = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', id, {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+      cookie_prefix: 'osaka_guide',
+      cookie_domain: 'none'
+    });
+    const tag = document.createElement('script');
+    tag.async = true;
+    tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+    document.head.appendChild(tag);
+
+    document.querySelectorAll('.shop-card').forEach(card => {
+      card.querySelector('.map-link').addEventListener('click', () => {
+        track('shop_map_click', {
+          shop_name: card.querySelector('h3').textContent.trim(),
+          shop_area: card.dataset.area
+        });
+      });
+    });
+    document.querySelectorAll('.filter').forEach(button => {
+      button.addEventListener('click', () => {
+        track('area_filter', {shop_area: button.dataset.filter === 'all' ? 'すべて' : button.dataset.filter});
+      });
+    });
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(entries => {
+        if (active && entries.some(e => e.isIntersecting && e.intersectionRatio >= 0.5)) {
+          track('shopping_tips_view');
+          observer.disconnect();
+        }
+      }, {threshold: 0.5});
+      observer.observe(document.querySelector('#guide-title'));
+    }
+  }
+  function choose(choice) {
+    try { localStorage.setItem(key, choice); } catch {}
+    notice.hidden = true;
+    if (choice === 'yes') start();
+    else {
+      active = false;
+      window['ga-disable-' + id] = true;
+      if (started) location.reload();
+    }
+  }
+  settings.hidden = false;
+  settings.onclick = () => {
+    notice.hidden = false;
+    denied.focus({preventScroll:true});
+  };
+  allowed.onclick = () => choose('yes');
+  denied.onclick = () => choose('no');
+  let saved;
+  try { saved = localStorage.getItem(key); } catch {}
+  if (saved === 'yes') start();
+  else if (saved !== 'no') notice.hidden = false;
+})();
+</script>
 </body>
 </html>
