@@ -2,7 +2,7 @@
 
 大阪のアメ村・心斎橋・堀江で、初めて古着屋を巡る人が「最初の一軒」を決めるためのガイドです。
 
-[現在の公開サイトを見る](https://osaka-furugiya.autumnadage11.chatgpt.site/) · [店舗一覧へ](https://osaka-furugiya.autumnadage11.chatgpt.site/#shops) · [服選びのコツへ](https://osaka-furugiya.autumnadage11.chatgpt.site/#guide)
+[現在の公開サイトを見る](https://yitsuki0507-png.github.io/Osaka-furugiya-meguri/) · [店舗一覧へ](https://yitsuki0507-png.github.io/Osaka-furugiya-meguri/#shops) · [服選びのコツへ](https://yitsuki0507-png.github.io/Osaka-furugiya-meguri/#guide)
 
 ## なぜ作ったのか
 
